@@ -1,110 +1,106 @@
 <div align="center">
 
   <!-- Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=200&section=header&text=Jesus%20Paz&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20Sistemas%20%7C%20Software%20Developer%20%F0%9F%87%BB%F0%9F%87%AA&descSize=20&descAlignY=55" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=200&section=header&text=Jesus%20Paz&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20Sistemas%20%7C%20Full-Stack%2C%20Mobile%20%26%20Backend%20Architecture&descSize=18&descAlignY=58" alt="Jesus Paz Banner" width="100%"/>
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer+%F0%9F%92%BB;Mobile+%7C+Web+%7C+Desktop+Developer+%F0%9F%93%B1;Reci%C3%A9n+graduado+de+Ingenier%C3%ADa+%F0%9F%8E%93;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&random=false&width=680&lines=Go+%C2%B7+Flutter+(Dart)+%C2%B7+TypeScript;Arquitectura+de+Software+%26+Sistemas+Local-First;AI-Augmented+Engineering+%26+Automatizaci%C3%B3n" alt="Typing SVG" />
   </a>
 
 </div>
 
 ---
 
-## 👋 Sobre Mí
+## Sobre mí
 
-```yaml
-nombre: Jesus Paz
-titulo: Ingeniero de Sistemas
-ubicacion: Venezuela 🇻🇪
-enfoque:
-  - Desarrollo Móvil (Flutter)
-  - Desarrollo Web (React / Next.js)
-  - Desarrollo de Escritorio
-  - IoT & Electrónica (Arduino)
-aprendiendo: Siempre algo nuevo 🚀
-fun_fact: Me apasiona construir soluciones a problemas reales
-```
+Ingeniero de Sistemas graduado en el Instituto Universitario Politécnico "Santiago Mariño" (IUPSM, Cabimas), con calificación máxima en mi trabajo de grado (*DevMind*, 20/20).
 
-- 🎓 Recién graduado de **Ingeniería en Sistemas**
-- 💻 Me apasiona el desarrollo de software en todas sus formas: **móvil, web y escritorio**
-- 🔭 Actualmente trabajando en proyectos con **Flutter, React y Node.js**
-- 🌱 Siempre aprendiendo nuevas tecnologías
-- ⚡ Combino software con hardware: sistemas biométricos, sensores ultrasónicos y más
-- 📫 Contáctame: **pazjesus2504@gmail.com**
+Enfocado en el diseño y desarrollo de software robusto, escalable y con buena arquitectura. Trabajo desde backends de alto rendimiento y aplicaciones móviles multiplataforma hasta la infraestructura que las sostiene, aplicando un enfoque de **AI-Augmented Engineering** para acelerar entregas y elevar la calidad del código.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-#### 💻 Lenguajes
+#### Backend & Lenguajes
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" width="48" height="48"/></a>&nbsp;
-<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" width="48" height="48"/></a>&nbsp;
-<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="48" height="48"/></a>&nbsp;
-<a href="https://dart.dev/" title="Dart"><img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" width="48" height="48"/></a>&nbsp;
-<a href="https://isocpp.org/" title="C++"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" width="48" height="48"/></a>&nbsp;
-<a href="https://en.cppreference.com/w/c" title="C"><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" width="48" height="48"/></a>&nbsp;
-<a href="https://www.php.net/" title="PHP"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" width="48" height="48"/></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="48" height="48"/></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" width="48" height="48"/></a>
+<a href="https://go.dev/" title="Go"><img src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" width="46" height="46"/></a>&nbsp;
+<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" width="46" height="46"/></a>&nbsp;
+<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="46" height="46"/></a>&nbsp;
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="46" height="46"/></a>&nbsp;
+<a href="https://dotnet.microsoft.com/" title="C# / .NET"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C# / .NET" width="46" height="46"/></a>
 
-#### 🧩 Frameworks & Librerías
+#### Mobile & Frontend
 
-<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" width="48" height="48"/></a>&nbsp;
-<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" width="48" height="48"/></a>&nbsp;
-<a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" width="48" height="48"/></a>&nbsp;
-<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="48" height="48"/></a>&nbsp;
-<a href="https://expressjs.com/" title="Express.js"><img src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express.js" width="48" height="48"/></a>
+<a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" width="46" height="46"/></a>&nbsp;
+<a href="https://dart.dev/" title="Dart"><img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" width="46" height="46"/></a>&nbsp;
+<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" width="46" height="46"/></a>&nbsp;
+<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" width="46" height="46"/></a>&nbsp;
+<a href="https://astro.build/" title="Astro"><img src="https://skillicons.dev/icons?i=astro&theme=dark" alt="Astro" width="46" height="46"/></a>&nbsp;
+<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" width="46" height="46"/></a>&nbsp;
+<a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" alt="Kotlin" width="46" height="46"/></a>
 
-#### 🗄️ Bases de Datos & Cloud
+#### Datos & Mensajería
 
-<a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="48" height="48"/></a>&nbsp;
-<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" width="48" height="48"/></a>&nbsp;
-<a href="https://firebase.google.com/" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" width="48" height="48"/></a>&nbsp;
-<a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" width="48" height="48"/></a>
+<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" width="46" height="46"/></a>&nbsp;
+<a href="https://www.sqlite.org/" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" width="46" height="46"/></a>&nbsp;
+<a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" width="46" height="46"/></a>&nbsp;
+<a href="https://redis.io/" title="Redis"><img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" width="46" height="46"/></a>&nbsp;
+<a href="https://www.prisma.io/" title="Prisma"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" alt="Prisma" width="46" height="46"/></a>&nbsp;
+<a href="https://supabase.com/" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" width="46" height="46"/></a>&nbsp;
+<a href="https://firebase.google.com/" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" width="46" height="46"/></a>
 
-#### 🔧 Herramientas
+![NATS JetStream](https://img.shields.io/badge/NATS_JetStream-0a1628?style=flat-square&logo=natsdotio&logoColor=60A5FA)
 
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="48" height="48"/></a>&nbsp;
-<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="48" height="48"/></a>&nbsp;
-<a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" width="48" height="48"/></a>&nbsp;
-<a href="https://www.arduino.cc/" title="Arduino"><img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino" width="48" height="48"/></a>&nbsp;
-<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" width="48" height="48"/></a>
+#### Infraestructura & Herramientas
+
+<a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" width="46" height="46"/></a>&nbsp;
+<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" width="46" height="46"/></a>&nbsp;
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="46" height="46"/></a>&nbsp;
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="46" height="46"/></a>
+
+![Caddy](https://img.shields.io/badge/Caddy-0a1628?style=flat-square&logo=caddy&logoColor=60A5FA)
+![MinIO](https://img.shields.io/badge/MinIO-0a1628?style=flat-square&logo=minio&logoColor=60A5FA)
+![PgBouncer](https://img.shields.io/badge/PgBouncer-0a1628?style=flat-square&logo=postgresql&logoColor=60A5FA)
 
 </div>
 
 ---
 
-## 📌 Proyectos Destacados
+## Proyectos Destacados
+
+| Proyecto | Descripción | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **mindpath-neuro** | Aplicación web clínica de apoyo neurológico. | React, Node.js, MySQL | [Ver repo](https://github.com/Jesus64000/mindpath-neuro) |
+| **healskin** | Aplicación móvil de salud dermatológica. | Flutter, Supabase | [Ver repo](https://github.com/Jesus64000/healskin) |
+| **geocar** | Sistema de geolocalización vehicular. | Flutter / Dart | [Ver repo](https://github.com/Jesus64000/geocar) |
+| **plataforma-don-filete** | E-commerce y gestión de pedidos. | React, Node.js, MySQL | [Ver repo](https://github.com/Jesus64000/plataforma-don-filete) |
+
+---
+
+## Actividad
 
 <div align="center">
-
-| Proyecto | Descripción | Link |
-|:--------:|:-----------:|:----:|
-| 🧠 **mindpath-neuro** | Proyecto de neurociencia y tecnología | [🔗 Ver repo](https://github.com/Jesus64000/mindpath-neuro) |
-| 🩺 **healskin** | Aplicación de salud dermatológica | [🔗 Ver repo](https://github.com/Jesus64000/healskin) |
-| 🚗 **geocar** | Sistema de geolocalización vehicular | [🔗 Ver repo](https://github.com/Jesus64000/geocar) |
-| 🔐 **sistema_biometria** | Sistema de autenticación biométrica | [🔗 Ver repo](https://github.com/Jesus64000/sistema_biometria) |
-| 🍖 **plataforma-don-filete** | Plataforma web de gestión | [🔗 Ver repo](https://github.com/Jesus64000/plataforma-don-filete) |
-| 🎵 **Sistema-Orquesta** | Sistema de gestión orquestal | [🔗 Ver repo](https://github.com/Jesus64000/Sistema-Orquesta) |
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jesus64000/Jesus64000/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jesus64000/Jesus64000/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Jesus64000/Jesus64000/output/github-snake.svg" width="100%" />
+  </picture>
 </div>
 
 ---
 
-## 🔗 Contacto
+## Contacto
 
 <div align="center">
 
-  [![Email](https://img.shields.io/badge/Email-pazjesus2504%40gmail.com-ffffff?style=for-the-badge&logo=gmail&logoColor=EA4335&color=0a1628&labelColor=EA4335)](mailto:pazjesus2504@gmail.com)
+  [![Email](https://img.shields.io/badge/Email-pazjesus2504%40gmail.com-0a1628?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335)](mailto:pazjesus2504@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jesus_Paz-0a1628?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/jesus-paz-32b69b204/)
   <!-- Descomenta cuando tengas tus perfiles listos:
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jesus_Paz-ffffff?style=for-the-badge&logo=linkedin&logoColor=white&color=0a1628&labelColor=0A66C2)](https://linkedin.com/in/TU-USUARIO)
-  [![Instagram](https://img.shields.io/badge/Instagram-@tu__usuario-ffffff?style=for-the-badge&logo=instagram&logoColor=white&color=0a1628&labelColor=E4405F)](https://instagram.com/TU-USUARIO)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-tu--sitio.com-ffffff?style=for-the-badge&logo=googlechrome&logoColor=white&color=0a1628&labelColor=1d4ed8)](https://tu-sitio.com)
+  [![Instagram](https://img.shields.io/badge/Instagram-@tu__usuario-0a1628?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/TU-USUARIO)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-tu--sitio.com-0a1628?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1d4ed8)](https://tu-sitio.com)
   -->
 
 </div>
@@ -112,5 +108,5 @@ fun_fact: Me apasiona construir soluciones a problemas reales
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=120&section=footer" alt="Footer Wave" width="100%"/>
 </div>
