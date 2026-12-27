@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=200&section=header&text=Jesus%20Paz&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20Sistemas%20%7C%20Full-Stack%2C%20Mobile%20%26%20Backend%20Architecture&descSize=18&descAlignY=58" alt="Jesus Paz Banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1d4ed8,100:60a5fa&height=200&section=header&text=Jesus%20Paz&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20Sistemas%20%7C%20Full-Stack%2C%20Mobile%20%26amp%3B%20Backend%20Architecture&descSize=18&descAlignY=58" alt="Jesus Paz Banner" width="100%"/>
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
